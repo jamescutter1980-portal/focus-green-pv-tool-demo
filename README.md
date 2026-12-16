@@ -17,6 +17,7 @@ The first load takes about a minute.
 The demo site runs inside your own browser, using WordPress Playground. It is not a Focus Green website.
 
 * A postcode you enter is sent to postcodes.io to find the location, and the location is sent to PVGIS (European Commission Joint Research Centre) for solar data.
+* The map is a street map from OpenFreeMap, built on OpenStreetMap data. Your browser fetches it straight from OpenFreeMap, so that service sees your address and the area you look at. It shows building outlines to draw a roof over. It is not an aerial photo: the full tool uses Ordnance Survey and aerial imagery, which need keys that a public demo cannot hold.
 * An enquiry you send through the form is stored in the demo site in your browser. It is not sent to Focus Green and nobody will reply to it.
 * Closing the tab ends the demo. WordPress Playground may keep a copy of the site in your browser's storage; you can delete it from the Playground's own menu.
 

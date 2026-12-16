@@ -10,6 +10,7 @@ The first load takes about a minute.
 
 * **This is a draft, version 0.1.0.** The copy, the prices and the engineering assumptions have not been approved. Do not rely on any figure it shows.
 * **The demo uses demonstration settings.** Maintenance cost, the yearly price change, the size bands and the grid connection amount are example values, not Focus Green prices. The page says "Demo mode" at the top.
+* **The battery option uses published market figures.** Where a site would export part of its generation, the costs step offers a battery. Its installed cost is a typical UK market range for a battery of that size, not a Focus Green price, and its efficiency, life and upkeep are published reference figures. None of them has been approved.
 * **Figures are indicative.** They are not a quote, a design or a guarantee of performance or savings.
 
 ## What happens to what you type

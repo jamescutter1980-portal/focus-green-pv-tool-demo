@@ -20,7 +20,7 @@
       "step": "installPlugin",
       "pluginZipFile": {
         "resource": "url",
-        "url": "https://raw.githubusercontent.com/jamescutter1980-portal/focus-green-pv-tool-demo/main/focus-green-pv-tool-0.1.0.zip?build=3"
+        "url": "https://raw.githubusercontent.com/jamescutter1980-portal/focus-green-pv-tool-demo/main/focus-green-pv-tool-0.1.0.zip?build=4"
       }
     },
     {
